@@ -229,6 +229,7 @@ class BraggPeak:
         peak=None,
         target_min=0.0,
         target_max=None,
+        save_path=None,
     ):
         """Plot an already simulated or newly simulated Bragg curve."""
         if isinstance(self, (int, float, np.integer, np.floating)):
@@ -276,7 +277,7 @@ class BraggPeak:
         depth = getattr(self, "depth", np.arange(len(deposited)) * self.bin_size)
         energy = self.initial_energy if energy is None else energy
 
-        plt.figure(figsize=(10, 6))
+        figure = plt.figure(figsize=(10, 6))
         plt.plot(
             depth * 100,
             deposited,
@@ -308,6 +309,8 @@ class BraggPeak:
         plt.xlim(0, max(target_max * 100 + 4, depth[-1] * 100))
         plt.grid(alpha=0.3)
         plt.legend()
+        if save_path is not None:
+            figure.savefig(save_path, format="pdf", bbox_inches="tight")
         plt.show()
 
         print(f"Bragg peak depth: {peak * 100:.2f} cm")
