@@ -10,5 +10,10 @@ Keep the notebooks and the `.py` files in the same folder - the notebooks import
 
 Running `proton_beam_therapy.ipynb` saves the graphs as descriptively named PDF files in the `figures` folder.
 
-AI declaration - 
+The two notebooks ending 'personal_appendix' are there to act as extra resources for two of the technical appendicies in the report, they are not a part of the main project.
+
+## Code credit
+Workshop code was used as the basis for the classes and adapted for our purpose. Further development was then done to write the specific code for our project independently.
+
+## AI declaration - 
 ChatGPT was used to assist with the development and debugging of the code, including identifying errors, and explaining programming concepts. All final code was written, reviewed, tested and approved by the group.
