@@ -9,3 +9,6 @@
 Keep the notebooks and the `.py` files in the same folder - the notebooks import the project classes from those files. Both notebooks require Python with NumPy and Matplotlib installed.
 
 Running `proton_beam_therapy.ipynb` saves the graphs as descriptively named PDF files in the `figures` folder.
+
+AI declaration - 
+ChatGPT was used to assist with the development and debugging of the code, including identifying errors, and explaining programming concepts. All final code was written, reviewed, tested and approved by the group.
